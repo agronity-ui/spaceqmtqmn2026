@@ -1,0 +1,8 @@
+{
+  "name": "abpaasu-study-lab-read-aloud",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ABPAasu Study Lab with local ElevenLabs Neural TTS proxy",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
