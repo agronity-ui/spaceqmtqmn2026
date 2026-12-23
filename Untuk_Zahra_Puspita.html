@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#122a23">
+<title>Untuk Zahra Puspita ♡</title>
+<style>
+:root{--bg:#102820;--panel:#244a3d;--mint:#bfe6b3;--cream:#f3f6e8;--soft:#b8cbbd;--pink:#edb5bb;--line:#ffffff20}
+*{box-sizing:border-box}
+html{min-height:100%;scroll-behavior:smooth}
+body{margin:0;font:16px/1.5 ui-rounded,"Avenir Next","Segoe UI",Arial,sans-serif;color:var(--cream);min-height:100svh;background:radial-gradient(ellipse at 50% 0%,#386748 0%,#22483a 30%,#132c25 64%,#0b1c17 100%);overflow-x:hidden}
+button,input{font:inherit}
+button{cursor:pointer;-webkit-tap-highlight-color:transparent}
+button:focus-visible,input:focus-visible{outline:3px solid #f7d9a9;outline-offset:5px}
+button:disabled{cursor:default;opacity:.45}
+[hidden]{display:none!important}
+.ambient{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:-1}
+.ambient i{position:absolute;width:var(--s);height:var(--s);border-radius:50%;background:#c4e8ab;box-shadow:0 0 12px #b6df9c;opacity:var(--o);animation:float var(--d) ease-in-out infinite alternate;animation-delay:var(--delay)}
+@keyframes float{to{transform:translate(22px,-38px);opacity:.08}}
+.sprig{position:fixed;width:112px;height:250px;opacity:.15;pointer-events:none;z-index:-1}
+.sprig.left{left:5%;bottom:7%;transform:rotate(-18deg)}
+.sprig.right{right:4%;top:12%;transform:rotate(157deg)}
+.sprig:before{content:"";position:absolute;left:55px;top:0;width:1px;height:100%;background:#c6e9a8;transform:rotate(11deg)}
+.sprig span{position:absolute;width:48px;height:25px;background:#b8d9a7;border-radius:0 85% 0 85%;transform:rotate(var(--r));left:var(--x);top:var(--y)}
+.shell{max-width:760px;min-height:100svh;margin:auto;display:flex;flex-direction:column;padding:26px 24px 22px;position:relative}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.mark{display:flex;align-items:center;gap:8px;letter-spacing:.12em;font-size:10px;font-weight:800;text-transform:uppercase;color:#d2e2cd}
+.mark span{font-size:18px;color:#d9edba;letter-spacing:0}
+.sound{color:#ceddce;background:none;border:1px solid var(--line);font-size:12px;border-radius:100px;padding:7px 12px;white-space:nowrap}
+.sound:hover{background:#ffffff10}
+.track{display:flex;justify-content:center;align-items:center;gap:7px;margin:32px 0 16px}
+.dot{height:7px;width:7px;border-radius:8px;background:#e5f2d62d;transition:all .3s}
+.dot.done{background:#b6d9a3}
+.dot.active{width:24px;background:#d3f2c5;box-shadow:0 0 12px #d3f2c555}
+.stage{flex:1;display:grid;place-items:center;text-align:center;width:100%;min-height:0}
+.page{width:100%;max-width:600px;animation:enter .55s cubic-bezier(.2,.9,.3,1) both;padding:12px 0 28px}
+@keyframes enter{from{opacity:0;transform:translateY(15px) scale(.985)}to{opacity:1;transform:none}}
+.kicker{font-size:11px;font-weight:750;letter-spacing:.19em;text-transform:uppercase;color:#baddae;margin:0 0 13px}
+h1,h2,p{margin:0}
+h1{font-family:Georgia,serif;font-size:clamp(42px,8vw,76px);font-weight:400;letter-spacing:-.06em;line-height:1.02}
+h1 em{font-weight:400;color:#c9e8b5}
+h2{font-size:clamp(27px,5.5vw,40px);letter-spacing:-.045em;line-height:1.15}
+.sub{color:var(--soft);max-width:450px;margin:13px auto 20px;font-size:14px}
+.big-sub{max-width:390px;color:#dce7d4;margin:21px auto 25px;font-size:16px;line-height:1.8}
+.primary,.secondary,.textbtn{border:none;min-height:45px;transition:transform .18s,background .18s;color:#193b2c;font-weight:700;border-radius:100px;padding:12px 24px}
+.primary{background:linear-gradient(125deg,#c7e9ae,#a5d1a0);box-shadow:0 5px 22px #0002}
+.primary:hover{background:#dcf1ca;transform:translateY(-2px)}
+.primary:active,.secondary:active{transform:scale(.96)}
+.secondary{background:#ffffff0a;border:1px solid #b6d6ac55;color:#e1ebda}
+.secondary:hover{background:#ffffff17}
+.textbtn{color:#c1d3c6;background:none;font-size:12px;padding:8px 12px;min-height:36px;font-weight:500}
+.textbtn:hover{text-decoration:underline}
+.actions{display:flex;justify-content:center;align-items:center;gap:10px;flex-wrap:wrap;margin-top:20px}
+.footer{text-align:center;color:#9ab1a5;font-size:11px;letter-spacing:.04em;padding:8px 0 0}
+.heart-orbit{height:132px;width:132px;position:relative;margin:8px auto 24px;border:1px solid #c1eab156;border-radius:50%;display:grid;place-items:center;box-shadow:inset 0 0 26px #c8e8b410,0 0 40px #99c78813}
+.heart-orbit:before,.heart-orbit:after{content:"✦";position:absolute;color:#d8eabd;animation:spark 2s infinite alternate;font-size:17px}
+.heart-orbit:before{left:4px;top:21px}.heart-orbit:after{right:6px;bottom:19px;animation-delay:.8s}
+.heart-orbit .heart{font-family:Georgia,serif;font-size:77px;line-height:1;color:#e2eecf;animation:beat 3s infinite}
+@keyframes beat{0%,80%,100%{transform:scale(1)}88%{transform:scale(1.08)}94%{transform:scale(.97)}}
+@keyframes spark{to{opacity:.25;transform:scale(.8)}}
+.game-card{margin:18px auto;width:min(100%,440px);background:#18382d75;border:1px solid var(--line);border-radius:24px;padding:20px 20px 16px;box-shadow:0 18px 40px #0002}
+.whisk-control{display:block;position:relative;height:190px;width:240px;max-width:100%;margin:3px auto 8px;background:none;border:0}
+.bowl{position:absolute;width:216px;height:84px;left:50%;top:95px;transform:translateX(-50%);background:linear-gradient(160deg,#d3e7cf69,#b4cfb51a);border:2px solid #c6e7c69a;border-radius:12px 12px 95px 95px;overflow:hidden;box-shadow:0 7px 20px #0003}
+.bowl:before{content:"";position:absolute;inset:auto 0 0;height:53px;background:linear-gradient(#b9df91,#83b966);border-radius:50% 50% 0 0}
+.bowl:after{content:"• ᴗ •";position:absolute;inset:45px 0 auto;color:#224831;font-size:23px;font-weight:bold;letter-spacing:3px}
+.rim{position:absolute;width:216px;height:35px;top:84px;left:50%;transform:translateX(-50%);border:2px solid #d6edd2af;border-radius:50%;background:#b8e0a823}
+.whisk{position:absolute;height:122px;width:57px;top:12px;left:calc(50% - 28px);transform:rotate(-14deg);transform-origin:50% 12%;filter:drop-shadow(0 5px 4px #0004)}
+.whisk:before{content:"";position:absolute;top:0;left:18px;width:19px;height:70px;border-radius:8px;background:linear-gradient(90deg,#b89864,#e6d6ae,#a17e4a)}
+.whisk:after{content:"";position:absolute;top:62px;left:0;width:57px;height:59px;border:3px solid #e0c99b;border-radius:45% 45% 38% 38%;background:repeating-linear-gradient(95deg,#c7ac7a66 0 3px,#f1e4bd 4px 6px,#a99462 7px 9px)}
+.whisk-control.stir .whisk{animation:stir .22s ease-in-out}
+@keyframes stir{0%{transform:rotate(-14deg)}50%{transform:rotate(23deg) translateX(11px)}100%{transform:rotate(-14deg)}}
+.froth{position:absolute;left:18%;right:18%;bottom:33px;height:30px;pointer-events:none}
+.froth b{position:absolute;bottom:0;border-radius:50%;background:#f0f6c5;opacity:.7;animation:bubbleup .55s ease-out forwards}
+@keyframes bubbleup{to{transform:translate(var(--dx),-65px) scale(.5);opacity:0}}
+.progress{height:10px;background:#ffffff14;border:1px solid #ffffff19;overflow:hidden;border-radius:20px;max-width:360px;margin:4px auto 9px}
+.progress div{height:100%;width:0;background:linear-gradient(90deg,#879f5c,#dcf2b5);border-radius:inherit;transition:width .16s}
+.stats{display:flex;justify-content:space-between;color:#d4e5cf;font-size:12px;max-width:360px;margin:0 auto}
+.mini-note{font-size:12px;color:#a9c4ad;margin:12px 0 0;min-height:18px}
+.catch{position:relative;overflow:hidden;height:285px;background:linear-gradient(180deg,#0f2b23a6,#264838ac);border:1px solid #a8d7b02d;border-radius:20px;width:min(100%,520px);margin:12px auto;touch-action:none;user-select:none}
+.catch:after{content:"";position:absolute;bottom:36px;left:0;right:0;border-top:1px dashed #b3d5b51c;pointer-events:none}
+.catch-hud{width:min(100%,520px);margin:0 auto;display:flex;justify-content:space-between;color:#e3eadc;font-size:13px}
+.cup{position:absolute;bottom:9px;width:70px;height:42px;left:50%;transform:translateX(-50%);background:linear-gradient(90deg,#d5e6cd,#f0f4e0 50%,#bfd1b7);border-radius:7px 7px 28px 28px;z-index:2;box-shadow:0 5px 9px #0004;color:#396a45;line-height:38px;font-size:22px;font-weight:600;pointer-events:none}
+.cup:before{content:"";position:absolute;top:-5px;left:0;right:0;height:12px;background:#89bb75;border:3px solid #eaf0d8;border-radius:50%}
+.cup:after{content:"";position:absolute;border:5px solid #d9e9d0;width:18px;height:20px;border-radius:0 15px 15px 0;right:-15px;top:6px}
+.treat{position:absolute;transform:translate(-50%,-50%);font-size:25px;line-height:1;user-select:none;filter:drop-shadow(0 2px 4px #0004);pointer-events:none}
+.overlay{position:absolute;inset:0;background:#122b24c9;display:grid;place-items:center;z-index:3;border-radius:inherit;padding:20px;backdrop-filter:blur(4px)}
+.overlay p{font-size:13px;color:#dce6d4;margin:7px auto 15px;max-width:280px}
+.overlay strong{font-size:23px}
+.memory{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;width:min(100%,400px);margin:20px auto 15px;perspective:600px}
+.mem{position:relative;aspect-ratio:1;background:transparent;border:0;padding:0;display:block;min-width:0;outline-offset:3px}
+.mem-inner{width:100%;height:100%;position:relative;transition:transform .35s;transform-style:preserve-3d}
+.mem.open .mem-inner,.mem.matched .mem-inner{transform:rotateY(180deg)}
+.mem-face{position:absolute;inset:0;border-radius:13px;display:flex;flex-direction:column;justify-content:center;align-items:center;backface-visibility:hidden;-webkit-backface-visibility:hidden;border:1px solid #b5ddad82}
+.mem-back{background:linear-gradient(150deg,#7daf81,#416d57);color:#e7f3db;font-size:27px;box-shadow:0 3px 8px #0002}
+.mem-front{transform:rotateY(180deg);background:#edf1d9;color:#345641;font-size:clamp(20px,7vw,38px)}
+.mem-front small{font-size:10px;font-weight:650;padding-top:3px}
+.mem.matched .mem-front{background:#c9e8a9;box-shadow:0 0 14px #cae5b44d}
+.memory-hud{display:flex;justify-content:space-between;width:min(100%,400px);margin:auto;font-size:12px;color:#d3e4d3}
+.lock{font-size:65px;margin:8px auto 16px;filter:drop-shadow(0 0 21px #a9ec9a50);animation:hovering 2.6s ease-in-out infinite}
+@keyframes hovering{50%{transform:translateY(-5px)}}
+.question-box{border:1px solid #c9e4ba33;border-radius:19px;background:#ffffff08;padding:18px;margin:22px auto 10px;max-width:420px}
+.question-box p{color:#e4ebde;margin-bottom:13px}
+input{min-width:0;width:100%;border-radius:100px;color:#f4f6e9;border:1px solid #ffffff33;background:#0f3028;padding:12px 17px;text-align:center;outline:none}
+input::placeholder{color:#acc8b4}
+.letter{position:relative;text-align:left;background:#f3f0df;color:#2f4837;max-width:510px;margin:20px auto 0;border-radius:5px;padding:33px 30px 29px;box-shadow:0 18px 48px #0004;overflow:hidden;border:1px solid #fff9;transform:rotate(-.5deg)}
+.letter:before{content:"";position:absolute;inset:8px;border:1px solid #9eac8b77;pointer-events:none}
+.letter .letter-tag{font-size:10px;text-transform:uppercase;letter-spacing:.2em;color:#718b6f;margin:0 0 18px}
+.letter h3{font:400 30px/1.2 Georgia,serif;margin:0 0 18px;letter-spacing:-.04em}
+.letter p{font-size:15px;line-height:1.85;margin-bottom:14px;color:#38503c}
+.signature{font-family:Georgia,serif;font-style:italic;font-size:26px}
+.stamp{position:absolute;right:27px;bottom:25px;border:1px solid #9a6c6d;border-radius:50%;width:55px;height:55px;display:grid;place-items:center;color:#a46e74;font-size:26px;transform:rotate(12deg);outline:1px dashed #a46e74;outline-offset:3px}
+.finalq{font-family:Georgia,serif;font-size:clamp(34px,6.8vw,59px);font-weight:400;letter-spacing:-.055em;line-height:1.18;max-width:590px;margin:16px auto}
+.finalq em{color:#cfebb7}
+.final-heart{font-size:50px;color:#e6f1d3;animation:beat 2.5s infinite}
+.answer{border:1px solid #bedda54d;background:#ffffff09;border-radius:24px;padding:30px 25px;max-width:490px;margin:auto}
+.answer .emoji{font-size:57px;margin-bottom:14px}
+.confetti{pointer-events:none;position:fixed;inset:0;overflow:hidden;z-index:20}
+.confetti b{position:absolute;top:-26px;left:var(--x);font-size:var(--size);animation:fall var(--dur) linear var(--delay) forwards}
+@keyframes fall{to{transform:translate(var(--drift),110vh) rotate(440deg);opacity:0}}
+@media(max-width:520px){.shell{padding:20px 18px 17px}.track{margin:24px 0 14px}.page{padding:10px 0 22px}.sprig{opacity:.09}.sprig.left{left:-42px}.sprig.right{right:-46px}.game-card{padding:16px}.catch{height:270px}.letter{padding:29px 24px 27px}.letter p{font-size:14px}.stamp{width:43px;height:43px;right:24px;bottom:22px}.actions{margin-top:16px}.top .mark{font-size:9px}.mem-face{border-radius:10px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="ambient" aria-hidden="true" id="ambient"></div>
+<div class="sprig left" aria-hidden="true"></div><div class="sprig right" aria-hidden="true"></div>
+<div class="confetti" id="confetti" aria-hidden="true"></div>
+<main class="shell">
+  <header class="top"><div class="mark"><span>♡</span> a little something for you</div><button class="sound" id="sound" type="button" aria-pressed="false">♪ Suara: mati</button></header>
+  <nav class="track" id="track" aria-label="Tahapan kejutan"></nav>
+  <div class="stage" id="stage">
+    <section class="page" data-page="0">
+      <div class="heart-orbit" aria-hidden="true"><span class="heart">♡</span></div>
+      <p class="kicker">To someone special</p>
+      <h1>Zahra<br><em>Puspita.</em></h1>
+      <p class="big-sub">Nafis punya sesuatu buat kamu.<br>Pelan-pelan aja, nikmatin setiap bagian, ya.</p>
+      <button class="primary" data-next>Mulai kejutan &nbsp;→</button>
+    </section>
+    <section class="page" data-page="1" hidden>
+      <p class="kicker">A little matcha break</p>
+      <h2>Whisk the Matcha 🍵</h2>
+      <p class="sub">Ketuk matcha berkali-kali atau tekan spasi sampai berbusa!</p>
+      <div class="game-card">
+        <button class="whisk-control" type="button" id="whisk" aria-label="Aduk matcha"><span class="rim"></span><span class="bowl"></span><span class="whisk"></span><span class="froth" id="froth"></span></button>
+        <div class="progress" role="progressbar" aria-label="Busa matcha" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" id="whiskProgress"><div id="foam"></div></div>
+        <div class="stats"><span id="foamPct">0% frothy</span><span id="whiskTime">15.0s</span></div>
+        <p class="mini-note" id="whiskNote" aria-live="polite">Waktu dimulai saat kamu mengaduk pertama kali.</p>
+      </div>
+      <div class="actions"><button class="primary" id="whiskNext" hidden data-next>Lanjut →</button><button class="secondary" id="whiskRetry" hidden>Coba lagi</button><button class="textbtn" data-next>Lewati game</button></div>
+    </section>
+    <section class="page" data-page="2" hidden>
+      <p class="kicker">Collect the little things</p>
+      <h2>Catch the Sweetness ♡</h2>
+      <p class="sub">Tangkap 10 hadiah manis dengan cangkir. Hindari biji kopi!</p>
+      <div class="catch-hud"><span id="catchScore">0 / 10</span><span id="catchTime">30s</span></div>
+      <div class="catch" id="catchArea" aria-label="Area permainan tangkap hadiah">
+        <div class="cup" id="cup">• ᴗ •</div>
+        <div class="overlay" id="catchOverlay"><div><strong id="catchTitle">Ready, Zahra?</strong><p id="catchCaption">Geser cangkir dengan jari, mouse, atau tombol panah kiri dan kanan.</p><button class="primary" id="catchStart">Let's go!</button></div></div>
+      </div>
+      <p class="mini-note">🍓 &nbsp; +1 &nbsp;&nbsp; 🍵 &nbsp; +1 &nbsp;&nbsp; ♡ &nbsp; +1 &nbsp;&nbsp; ☕ &nbsp; −1</p>
+      <div class="actions"><button class="primary" id="catchNext" hidden data-next>Lanjut →</button><button class="textbtn" data-next>Lewati game</button></div>
+    </section>
+    <section class="page" data-page="3" hidden>
+      <p class="kicker">Make a little memory</p>
+      <h2>Matcha Memory 🌿</h2>
+      <p class="sub">Balik kartu dan temukan keenam pasangan yang sama.</p>
+      <div class="memory" id="memory"></div>
+      <div class="memory-hud"><span id="moves">Langkah: 0</span><span id="pairs">Pasangan: 0/6</span></div>
+      <p class="mini-note" id="memNote" aria-live="polite">A small memory can mean a lot.</p>
+      <div class="actions"><button class="primary" id="memoryNext" hidden data-next>Lanjut →</button><button class="textbtn" id="memoryReset">Acak ulang</button><button class="textbtn" data-next>Lewati game</button></div>
+    </section>
+    <section class="page" data-page="4" hidden>
+      <div class="lock" id="lock" aria-hidden="true">🔒</div>
+      <h2>One last thing...</h2>
+      <p class="sub">Satu pertanyaan kecil untuk membuka pesan dari Nafis.</p>
+      <form id="unlockForm" class="question-box">
+        <p>Siapa nama orang yang bikin kejutan ini untuk Zahra?</p>
+        <input id="unlockInput" type="text" placeholder="Ketik jawabannya di sini…" autocomplete="off" aria-label="Nama pembuat kejutan" required>
+        <p class="mini-note" id="unlockNote" aria-live="polite">Petunjuk: N _ f _ s</p>
+        <button class="primary" type="submit">Buka pesan ♡</button>
+      </form>
+    </section>
+    <section class="page" data-page="5" hidden>
+      <p class="kicker">A letter from Nafis</p>
+      <h2>Untuk kamu.</h2>
+      <article class="letter">
+        <p class="letter-tag">To Zahra Puspita ♡</p>
+        <h3>Hai, Zahra.</h3>
+        <p>Terima kasih sudah sampai di bagian ini. Aku nggak pandai merangkai kata yang sempurna, tapi ada hal sederhana yang ingin aku sampaikan.</p>
+        <p>Aku ingin terus mengenalmu, menghargai setiap ceritamu, dan hadir di saat kamu membutuhkanku. Bukan hanya untuk hari ini, tapi untuk hari-hari yang akan datang.</p>
+        <p>Tanpa harus terburu-buru, tanpa harus menjadi apa yang orang lain harapkan. Aku cuma ingin bertanya satu hal...</p>
+        <div class="signature">Nafis</div><span class="stamp" aria-hidden="true">♡</span>
+      </article>
+      <div class="actions"><button class="primary" data-next>What is it? →</button></div>
+    </section>
+    <section class="page" data-page="6" hidden>
+      <div class="final-heart" aria-hidden="true">♡</div>
+      <p class="kicker">With all sincerity</p>
+      <h2 class="finalq">Bolehkah Nafis menjadi <em>PDD abadi</em> hidupmu?</h2>
+      <p class="big-sub">Aku ingin mendengar jawabanmu, apa pun itu.</p>
+      <div class="actions"><button class="primary" id="yes">Boleh, Nafis ♡</button><button class="secondary" id="maybe">Aku mau pikir dulu</button></div>
+    </section>
+    <section class="page" data-page="7" hidden>
+      <div class="answer">
+        <div class="emoji" id="answerIcon">💚</div>
+        <h2 id="answerTitle"></h2>
+        <p class="big-sub" id="answerText"></p>
+        <button class="primary" id="copyAnswer">Salin jawabanku</button>
+        <p class="mini-note" id="copyStatus" aria-live="polite">Jawaban ini tidak otomatis dikirim ke siapa pun.</p>
+      </div>
+      <div class="actions"><button class="textbtn" id="restart">Ulangi dari awal ↻</button></div>
+    </section>
+  </div>
+  <footer class="footer">Made with a little love by Nafis &nbsp; · &nbsp; for Zahra</footer>
+</main>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const pages=[...document.querySelectorAll('[data-page]')];
+let page=0, sound=false, audioCtx=null, reply="";
+const track=$('track');
+for(let n=0;n<7;n++){let d=document.createElement('span');d.className='dot';track.append(d)}
+for(let n=0;n<43;n++){let b=document.createElement('i');b.style.cssText='left:'+Math.random()*100+'%;top:'+Math.random()*100+'%;--s:'+(2+Math.random()*5)+'px;--o:'+(0.12+Math.random()*.4)+';--d:'+(3+Math.random()*7)+'s;--delay:-'+Math.random()*8+'s';$('ambient').append(b)}
+document.querySelectorAll('.sprig').forEach(el=>{for(let i=0;i<8;i++){let l=document.createElement('span');l.style.cssText='--x:'+(i%2?53:17)+'px;--y:'+(16+i*28)+'px;--r:'+(i%2?-43:144)+'deg';el.append(l)}});
+function tone(freq=520,len=.12){if(!sound)return;try{audioCtx??=new (window.AudioContext||window.webkitAudioContext)();if(audioCtx.state==='suspended')audioCtx.resume();let o=audioCtx.createOscillator(),g=audioCtx.createGain();o.type='sine';o.frequency.value=freq;g.gain.setValueAtTime(.055,audioCtx.currentTime);g.gain.exponentialRampToValueAtTime(.001,audioCtx.currentTime+len);o.connect(g);g.connect(audioCtx.destination);o.start();o.stop(audioCtx.currentTime+len)}catch(e){}}
+$('sound').onclick=()=>{sound=!sound;$('sound').textContent='♪ Suara: '+(sound?'aktif':'mati');$('sound').setAttribute('aria-pressed',String(sound));tone(659)};
+function show(n){stopWhisk();stopCatch();clearTimeout(memoryTimer);page=n;pages.forEach((p,i)=>p.hidden=i!==n);[...track.children].forEach((d,i)=>d.className='dot '+(i<Math.min(n,6)?'done':i===Math.min(n,6)?'active':''));track.setAttribute('aria-label',n===7?'Kejutan selesai':'Tahapan '+(n+1)+' dari 7');window.scrollTo({top:0,behavior:'instant'});if(n===1)resetWhisk();if(n===2)resetCatch();if(n===3)resetMemory();if(n===4){$('unlockInput').value='';$('unlockNote').textContent='Petunjuk: N _ f _ s';$('lock').textContent='🔒';$('unlockForm').querySelector('button').disabled=false;$('unlockInput').disabled=false}tone(580)}
+document.querySelectorAll('[data-next]').forEach(b=>b.onclick=()=>show(Math.min(page+1,7)));
+function celebrate(count=35){let host=$('confetti');for(let i=0;i<count;i++){let e=document.createElement('b');let symbols=['♡','✦','✿','♥'];e.textContent=symbols[i%4];e.style.cssText='--x:'+Math.random()*100+'%;--size:'+(12+Math.random()*16)+'px;--dur:'+(2.6+Math.random()*3)+'s;--delay:'+Math.random()*.7+'s;--drift:'+(Math.random()*140-70)+'px;color:'+['#d4efbb','#f4cad0','#e9eacc'][i%3];host.append(e);setTimeout(()=>e.remove(),6500)}}
+let whiskHits=0,whiskDeadline=0,whiskTimer=0,whiskState='idle';
+function stopWhisk(){clearInterval(whiskTimer);whiskTimer=0}
+function resetWhisk(){stopWhisk();whiskHits=0;whiskState='idle';whiskDeadline=0;$('foam').style.width='0%';$('foamPct').textContent='0% frothy';$('whiskTime').textContent='15.0s';$('whiskNote').textContent='Waktu dimulai saat kamu mengaduk pertama kali.';$('whiskNext').hidden=true;$('whiskRetry').hidden=true;$('whisk').disabled=false;$('whiskProgress').setAttribute('aria-valuenow','0')}
+function whiskTick(){const left=Math.max(0,(whiskDeadline-performance.now())/1000);$('whiskTime').textContent=left.toFixed(1)+'s';if(left<=0&&whiskState==='running'){whiskState='lost';stopWhisk();$('whisk').disabled=true;$('whiskNote').textContent='Waktunya habis, yuk coba lagi!';$('whiskRetry').hidden=false}}
+function stir(){if(whiskState==='won'||whiskState==='lost')return;if(whiskState==='idle'){whiskState='running';whiskDeadline=performance.now()+15000;whiskTimer=setInterval(whiskTick,70);$('whiskNote').textContent='Aduk terus, Zahra!'}if(performance.now()>=whiskDeadline){whiskTick();return}whiskHits++;let p=Math.min(100,Math.round(whiskHits/24*100));$('foam').style.width=p+'%';$('foamPct').textContent=p+'% frothy';$('whiskProgress').setAttribute('aria-valuenow',p);let b=$('whisk');b.classList.remove('stir');void b.offsetWidth;b.classList.add('stir');let e=document.createElement('b');let s=4+Math.random()*9;e.style.cssText='width:'+s+'px;height:'+s+'px;left:'+Math.random()*100+'%;--dx:'+(Math.random()*60-30)+'px';$('froth').append(e);setTimeout(()=>e.remove(),600);tone(400+p*2,.06);if(p===100){whiskState='won';stopWhisk();$('whisk').disabled=true;$('whiskNote').textContent='Perfect! Matcha-nya siap. ♡';$('whiskNext').hidden=false;celebrate(18)}}
+$('whisk').onclick=stir;$('whiskRetry').onclick=resetWhisk;
+let running=false,catchRAF=0,spawnAt=0,catchEnd=0,lastFrame=0,score=0,cupX=0,items=[],keys={};
+const area=$('catchArea'),cup=$('cup');
+function stopCatch(){running=false;cancelAnimationFrame(catchRAF);catchRAF=0;items.forEach(o=>o.el.remove());items=[];keys={}}
+function resetCatch(){stopCatch();score=0;cupX=area.clientWidth/2;cup.style.left=cupX+'px';$('catchScore').textContent='0 / 10';$('catchTime').textContent='30s';$('catchNext').hidden=true;$('catchOverlay').hidden=false;$('catchTitle').textContent='Ready, Zahra?';$('catchCaption').textContent='Geser cangkir dengan jari, mouse, atau tombol panah kiri dan kanan.';$('catchStart').textContent="Let's go!";$('catchStart').hidden=false}
+function moveCup(x){cupX=Math.max(35,Math.min(area.clientWidth-35,x));cup.style.left=cupX+'px'}
+function spawn(){let bad=Math.random()<.2,el=document.createElement('span');el.className='treat';el.textContent=bad?'☕':['🍓','🍵','♡'][Math.floor(Math.random()*3)];if(el.textContent==='♡')el.style.color='#f4c1cd';let item={el,bad,x:20+Math.random()*(area.clientWidth-40),y:-16,v:108+Math.random()*57};el.style.left=item.x+'px';el.style.top=item.y+'px';area.insertBefore(el,cup);items.push(item)}
+function finishCatch(won){stopCatch();$('catchOverlay').hidden=false;$('catchTitle').textContent=won?'Sweet! You did it ♡':'Hampir berhasil!';$('catchCaption').textContent=won?'You caught all the sweet little things.':'Nggak apa-apa. Coba lagi atau lanjut saja, ya.';$('catchStart').hidden=won;$('catchStart').textContent='Coba lagi';$('catchNext').hidden=!won;if(won){tone(880,.25);celebrate(25)}}
+function catchFrame(now){if(!running)return;let dt=Math.min(.05,(now-lastFrame)/1000);lastFrame=now;let remain=Math.max(0,Math.ceil((catchEnd-now)/1000));$('catchTime').textContent=remain+'s';if(keys.ArrowLeft)moveCup(cupX-280*dt);if(keys.ArrowRight)moveCup(cupX+280*dt);if(now>=spawnAt){spawn();spawnAt=now+700+Math.random()*200}const line=area.clientHeight-40;
+for(let i=items.length-1;i>=0;i--){let o=items[i],old=o.y;o.y+=o.v*dt;o.el.style.top=o.y+'px';if(old<line&&o.y>=line&&Math.abs(o.x-cupX)<42){score=Math.max(0,score+(o.bad?-1:1));$('catchScore').textContent=score+' / 10';tone(o.bad?230:620,.09);o.el.remove();items.splice(i,1)}else if(o.y>area.clientHeight+20){o.el.remove();items.splice(i,1)}}
+if(score>=10){finishCatch(true);return}if(remain===0){finishCatch(false);return}catchRAF=requestAnimationFrame(catchFrame)}
+$('catchStart').onclick=()=>{resetCatch();running=true;$('catchOverlay').hidden=true;let now=performance.now();catchEnd=now+30000;spawnAt=now+150;lastFrame=now;catchRAF=requestAnimationFrame(catchFrame)};
+area.addEventListener('pointermove',e=>{if(running)moveCup(e.clientX-area.getBoundingClientRect().left)});
+area.addEventListener('pointerdown',e=>{if(running){moveCup(e.clientX-area.getBoundingClientRect().left);try{area.setPointerCapture(e.pointerId)}catch(err){}}});
+window.addEventListener('resize',()=>{if(page===2)moveCup(cupX||area.clientWidth/2)});
+document.addEventListener('keydown',e=>{if(page===1&&e.code==='Space'&&document.activeElement.tagName!=='BUTTON'){e.preventDefault();if(!e.repeat)stir()}else if(page===2&&running&&(e.key==='ArrowLeft'||e.key==='ArrowRight')){e.preventDefault();keys[e.key]=true}});
+document.addEventListener('keyup',e=>{keys[e.key]=false});
+window.addEventListener('blur',()=>keys={});
+const motifs=[['🍵','Matcha'],['🍓','Strawberry'],['♡','Love'],['🌿','Leaf'],['🌙','Moon'],['✿','Flower']];
+let first=null,blocked=false,matches=0,moves=0,memoryTimer=0;
+function resetMemory(){clearTimeout(memoryTimer);first=null;blocked=false;matches=0;moves=0;$('moves').textContent='Langkah: 0';$('pairs').textContent='Pasangan: 0/6';$('memNote').textContent='A small memory can mean a lot.';$('memoryNext').hidden=true;let deck=[0,1,2,3,4,5,0,1,2,3,4,5];for(let i=deck.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[deck[i],deck[j]]=[deck[j],deck[i]]}const host=$('memory');host.replaceChildren();deck.forEach((v,i)=>{let b=document.createElement('button');b.className='mem';b.dataset.value=v;b.setAttribute('aria-label','Balik kartu '+(i+1));b.innerHTML='<div class="mem-inner"><div class="mem-face mem-back">❧</div><div class="mem-face mem-front">'+motifs[v][0]+'<small>'+motifs[v][1]+'</small></div></div>';b.onclick=()=>flip(b);host.append(b)})}
+function flip(b){if(blocked||b===first||b.classList.contains('matched'))return;b.classList.add('open');b.setAttribute('aria-label',motifs[+b.dataset.value][1]);tone(490);if(!first){first=b;return}moves++;$('moves').textContent='Langkah: '+moves;let a=first;first=null;if(a.dataset.value===b.dataset.value){[a,b].forEach(c=>{c.classList.add('matched');c.setAttribute('aria-label',motifs[+c.dataset.value][1]+', cocok')});matches++;$('pairs').textContent='Pasangan: '+matches+'/6';tone(750);if(matches===6){$('memNote').textContent='All memories found! You did it, Zahra. ♡';$('memoryNext').hidden=false;celebrate(28)}}else{blocked=true;memoryTimer=setTimeout(()=>{[a,b].forEach(c=>{c.classList.remove('open');c.setAttribute('aria-label','Balik kartu '+([...$('memory').children].indexOf(c)+1))});blocked=false},780)}}
+$('memoryReset').onclick=resetMemory;
+$('unlockForm').onsubmit=e=>{e.preventDefault();let answer=$('unlockInput').value.trim().toLowerCase();if(answer==='nafis'||answer.split(/\s+/).includes('nafis')){$('lock').textContent='🔓';$('unlockNote').textContent='Benar! Pesan terbuka…';$('unlockForm').querySelector('button').disabled=true;$('unlockInput').disabled=true;tone(880,.25);celebrate(15);setTimeout(()=>{if(page===4)show(5)},800)}else{$('unlockNote').textContent='Belum tepat. Ingat petunjuknya, ya: Nafis.';tone(250)}};
+function answer(yes){reply=yes?'Boleh, Nafis ♡':'Aku mau pikir dulu';$('answerIcon').textContent=yes?'💚':'🌿';$('answerTitle').textContent=yes?'Terima kasih, Zahra!':'Nggak apa-apa, Zahra.';$('answerText').textContent=yes?'Jawabanmu berarti banyak buatku. Semoga aku bisa menjadi PDD abadi yang baik untukmu.':'Ambil waktu yang kamu butuhkan. Apa pun jawabanmu nanti, aku akan tetap menghargainya.';$('copyStatus').textContent='Jawaban ini tidak otomatis dikirim ke siapa pun.';show(7);if(yes)celebrate(75)}
+$('yes').onclick=()=>answer(true);$('maybe').onclick=()=>answer(false);
+$('copyAnswer').onclick=async()=>{try{if(navigator.clipboard&&window.isSecureContext){await navigator.clipboard.writeText(reply)}else{let t=document.createElement('textarea');t.value=reply;t.style.position='fixed';t.style.opacity='0';document.body.append(t);t.select();let ok=document.execCommand('copy');t.remove();if(!ok)throw Error('copy')}$('copyStatus').textContent='Jawaban disalin. Kamu bisa kirim sendiri ke Nafis.'}catch(e){$('copyStatus').textContent='Jawabanmu: '+reply+' — salin secara manual.'}};
+$('restart').onclick=()=>{reply='';$('confetti').replaceChildren();show(0)};
+show(0);
+</script>
+</body>
+</html>
